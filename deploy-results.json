@@ -1,0 +1,96 @@
+{
+  "app": "0xc68bf7b3c875893e7c2fb66d585adff2f6e7b8ad",
+  "guard": "0xb525396dfa97d5b367b2aa7b2d06986bc7c03db4",
+  "txs": {
+    "deploy_demoapp": {
+      "hash": "0x3a050836389fc02747d2a7283eb2e7431de21b788687c3e326020e7a79a580bc",
+      "status": "0x1",
+      "gasUsed": 164853,
+      "block": 34385942
+    },
+    "deploy_guard": {
+      "hash": "0xe0b4b3b1dab3a4d9438c472a0cdad50ef28f60fb6f0839079e076eb92cc67af3",
+      "status": "0x1",
+      "gasUsed": 1052293,
+      "block": 34385949
+    },
+    "set_allowed": {
+      "hash": "0xc9f526451caa247569f812afa5809377fdd982c254615a311561a46472c10da6",
+      "status": "0x1",
+      "gasUsed": 48424,
+      "block": 34385958
+    },
+    "fund": {
+      "hash": "0x4f96991c44adc0e35dce096e866663dfeb4779ab15319b70a3ff25862e6eaaeb",
+      "status": "0x1",
+      "gasUsed": 23232,
+      "block": 34385966
+    },
+    "boundaryA_1": {
+      "hash": "0x34fa81b4243625274037fbf5c4ce03fbc3de8a3270ab715a21d826ba8471a9a9",
+      "status": "0x0",
+      "gasUsed": 159825,
+      "block": 34385974
+    },
+    "boundaryA_2": {
+      "hash": "0x337179c4b3a459f5e32f20193a25182dcb3b791bb1da354e340b99e639b1a7db",
+      "status": "0x0",
+      "gasUsed": 159825,
+      "block": 34385982
+    },
+    "boundaryA_3": {
+      "hash": "0x9a3cc3faf386860b9cd0eb86a26528f43de5fe346dc5958a855211160fb7ae36",
+      "status": "0x0",
+      "gasUsed": 159825,
+      "block": 34385990
+    },
+    "boundaryA_4": {
+      "hash": "0xa4bae0a4adba3a792485db7da912a08453799528dc1db3dce81afe89cd822bbb",
+      "status": "0x0",
+      "gasUsed": 159825,
+      "block": 34385999
+    },
+    "boundaryA_5": {
+      "hash": "0x90dfef7f34a45efc6b16a61fec887542e209a0f9e5fb983a16ef8bdbdef51f5f",
+      "status": "0x0",
+      "gasUsed": 159825,
+      "block": 34386007
+    },
+    "boundaryB_percall": {
+      "hash": "0x45e31992f7407eebfc53ce3a802e377e09204ab584d37421523dd006670e1e31",
+      "status": "0x0",
+      "gasUsed": 39326,
+      "block": 34386015
+    },
+    "boundaryB_allowlist": {
+      "hash": "0x5fc4e796a7652fb5d9e625ae47751d4542577ef5da22a30a4cb93bc1fa2c92a8",
+      "status": "0x0",
+      "gasUsed": 35111,
+      "block": 34386022
+    },
+    "boundaryA_ok_1": {
+      "hash": "0x0a47b707c00a6f586c5a39a214e016fa8c0a2f1c117ad763ac844475d8dbd1bf",
+      "status": "0x1",
+      "gasUsed": 185194,
+      "block": 34386039
+    },
+    "boundaryA_ok_2": {
+      "hash": "0x44e6d5491be159b154f3293653252ea9d3349a9324c021d2b99b45a451fa0346",
+      "status": "0x1",
+      "gasUsed": 82594,
+      "block": 34386048
+    },
+    "boundaryA_ok_3": {
+      "hash": "0x122fa7c5a2a49e5b006d82c23bc21acb84f0c890298eff523b246fe9eb4b1407",
+      "status": "0x1",
+      "gasUsed": 82594,
+      "block": 34386056
+    },
+    "boundaryA_quota_revert": {
+      "hash": "0xa4474a3ebfa4ac8acbe9747c4aefa7b5e69c23c261f2a7ea88dbedb851839bbe",
+      "status": "0x0",
+      "gasUsed": 37433,
+      "block": 34386063
+    }
+  }
+}

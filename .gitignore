@@ -6,3 +6,5 @@ lib/
 deployer-key.txt
 .env
 STATUS.md
+demo/
+SUBMISSION.md
